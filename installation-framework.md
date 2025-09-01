@@ -4,6 +4,13 @@ Guía paso a paso para configurar el entorno de automatización móvil usando We
 
 ---
 
+# Proyecto Base de Automatización
+
+Este proyecto tiene como objetivo ayudar a la comunidad de automatizadores a crear cualquier suite de pruebas móvil o web desde una base sólida y escalable.
+
+⭐ Si este proyecto te resulta útil, ¡dale una estrella en GitHub! ⭐
+
+
 ## ✅ Requisitos Previos
 
 ### 1. Instalar Java

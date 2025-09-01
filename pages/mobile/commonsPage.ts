@@ -48,23 +48,24 @@ class CommonsPage extends Page {
      * General Methods for finding elements by specifics texts - Web
     **/
 
-    async findlabelbytext(text: string) {
-        const elem = await $('//*[@text="' + text + '"]');
-        elem.touchScroll(100, 100)
+    async findLabelByText(text: string) {
+        const elem = await $(`//*[@text="${text}"]`);
+        await elem.scrollIntoView(); // Reemplaza touchScroll
         return elem;
     }
 
-    async findbuttonbytext(text: string) {
-        const elem = await $('//*[@text="' + text + '"]');
-        elem.touchScroll(100, 100)
+    async findButtonByText(text: string) {
+        const elem = await $(`//*[@text="${text}"]`);
+        await elem.scrollIntoView();
         return elem;
     }
 
-    async findinputbytext(text: string) {
-        const elem = await $('//*[@text="' + text + '"]');
-        elem.touchScroll(100, 100)
+    async findInputByText(text: string) {
+        const elem = await $(`//*[@text="${text}"]`);
+        await elem.scrollIntoView();
         return elem;
     }
+
 
     async tapbytext(text: string) {
         try {

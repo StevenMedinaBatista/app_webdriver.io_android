@@ -1,3 +1,4 @@
+import { browser } from '@wdio/globals'
 
 const waitforTimeout = 30000;
 const commandTimeout = 3000;
@@ -11,7 +12,9 @@ export const config: WebdriverIO.Config = {
     // WebdriverIO allows it to run your tests in arbitrary locations (e.g. locally or
     // on a remote machine).
     runner: 'local',
-    port: 4724,
+    hostname: 'localhost',
+    port: 4723,
+    automationProtocol: 'webdriver',
     //
     // ==================
     // Specify Test Files
@@ -29,7 +32,7 @@ export const config: WebdriverIO.Config = {
     // will be called from there.
     //
     specs: [
-        './features/mobile/*.feature'
+        '../features/mobile/*.feature'
     ],
     // Patterns to exclude.
     exclude: [
@@ -57,21 +60,23 @@ export const config: WebdriverIO.Config = {
     // Sauce Labs platform configurator - a great tool to configure your capabilities:
     // https://docs.saucelabs.com/reference/platforms-configurator
     //
-    capabilities: [{
-        maxInstances: 1,
-        platformName: 'Android',
-        platformVersion: '16.0',
-        app: 'app/android.wdio.native.app.v1.0.8.apk',
-        // appPackage: 'com.appname.appname',
-        deviceName:  'Pixel 9',
-        automationName: 'UiAutomator2',
-        autoGrantPermissions: true,
-        autoAcceptAlerts: true,
-        //language: "es",
-        //locale: "LA",
-        //noReset: true,
-        //newCommandTimeout: 300000,
-    }],
+    capabilities: [
+        {
+            'platformName': 'Android',
+            'appium:platformVersion': '16.0',
+            'appium:app': 'app/android.wdio.native.app.v1.0.8.apk',
+            'appium:deviceName': 'Pixel 9',
+            'appium:automationName': 'UiAutomator2',
+            'appium:autoGrantPermissions': true,
+            'appium:autoAcceptAlerts': true,
+            'appium:noReset': false,
+            'appium:fullReset': true,
+            'appium:newCommandTimeout': 300000,
+            // 'appium:language': 'es',
+            // 'appium:locale': 'LA',
+        },
+    ],
+
 
 
     //autoGrantPermissions: true,
@@ -164,7 +169,7 @@ export const config: WebdriverIO.Config = {
     // If you are using Cucumber you need to specify the location of your step definitions.
     cucumberOpts: {
         // <string[]> (file/dir) require files before executing features
-        require: ['./stepDefinitions/mobile/*.ts'],
+        require: ['../stepDefinitions/mobile/*.ts'],
         // <boolean> show full backtrace for errors
         backtrace: false,
         // <string[]> ("extension:module") require files with the given EXTENSION after requiring MODULE (repeatable)
@@ -267,10 +272,15 @@ export const config: WebdriverIO.Config = {
      * Runs after a Cucumber scenario
      */
     afterScenario: async function () {
-        await browser.closeApp();
-        await browser.reset();
-
-        //++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
+        // Reinicia la app después de cada escenario
+        const appPath = 'app/android.wdio.native.app.v1.0.8.apk';
+        try {
+            await driver.removeApp('io.appium.android.apis'); // reemplaza con appPackage si lo sabes
+        } catch (err) {
+            console.warn('No se pudo cerrar la app: ', err.message);
+        }
+        await driver.installApp(appPath);
+        await driver.activateApp(appPath);
     },
     /**
      * Runs after a Cucumber feature

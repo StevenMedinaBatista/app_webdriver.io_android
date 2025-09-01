@@ -58,11 +58,10 @@ export const config: WebdriverIO.Config = {
     // The capabilities are set up on another file to convert more
     // Feasible the process.
     capabilities: [{
-        maxInstances: 1,
-        autoGrantPermissions: true,
-        autoAcceptAlerts: true,
-        language: "es",
-        locale: "LA",
+        'appium:autoGrantPermissions': true,
+        'appium:autoAcceptAlerts': true,
+        'appium:language': "es",
+        'appium:locale': "LA",
     }],
     //
     // ===================
@@ -254,8 +253,7 @@ export const config: WebdriverIO.Config = {
      * Runs after a Cucumber scenario
      */
     afterScenario: async function (world, result) {
-        await browser.closeApp();
-        await browser.reset();
+        await driver.reloadSession();
     },
     /**
      * Runs after a Cucumber feature

@@ -28,7 +28,7 @@ export const config: WebdriverIO.Config = {
     // will be called from there.
     //
     specs: [
-        './features/mobile/*.feature'
+        '../features/mobile/*.feature'
     ],
     // Patterns to exclude.
     exclude: [
@@ -265,8 +265,7 @@ export const config: WebdriverIO.Config = {
      * Runs after a Cucumber scenario
      */
     afterScenario: async function () {
-        await browser.closeApp();
-        await browser.reset();
+        await driver.reloadSession();
     },
     /**
      * Runs after a Cucumber feature

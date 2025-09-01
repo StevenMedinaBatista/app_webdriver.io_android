@@ -1,0 +1,102 @@
+[90m2025-09-01T00:29:11.699Z[39m [96mINFO[39m [97m@wdio/browserstack-service[39m BrowserStack service started with id: fd946256-cd6e-4de2-93a3-e86e69b1c822
+[90m2025-09-01T00:29:11.707Z[39m [32mDEBUG[39m [97m@wdio/browserstack-service[39m Sending SDK event with data {
+  userName: '[REDACTED]',
+  accessKey: '[REDACTED]',
+  event_type: 'SDKTestAttempted',
+  detectedFramework: 'WebdriverIO-cucumber',
+  event_properties: {
+    sdkRunId: 'fd946256-cd6e-4de2-93a3-e86e69b1c822',
+    testhub_uuid: undefined,
+    language_framework: 'WebdriverIO_cucumber',
+    referrer: 'WebdriverIO-cucumber/9.18.3',
+    language: 'WebdriverIO',
+    languageVersion: 'v22.17.1',
+    buildName: 'undefined',
+    buildIdentifier: 'undefined',
+    os: 'Windows_NT',
+    hostname: 'StevenMedina',
+    productMap: {
+      observability: true,
+      accessibility: null,
+      percy: false,
+      automate: true,
+      app_automate: false
+    },
+    product: [ 'observability', 'automate' ],
+    framework: 'cucumber'
+  }
+}
+[90m2025-09-01T00:29:12.248Z[39m [32mDEBUG[39m [97m@wdio/browserstack-service[39m Funnel Event Response: "{\"message\":\"SDK Event recorded successfully\"}"
+[90m2025-09-01T00:29:12.248Z[39m [32mDEBUG[39m [97m@wdio/browserstack-service[39m Funnel event success
+[90m2025-09-01T00:29:12.248Z[39m [32mDEBUG[39m [97m@wdio/browserstack-service[39m app is not defined in browserstack-service config, skipping ...
+[90m2025-09-01T00:29:12.249Z[39m [33mWARN[39m [97m@wdio/browserstack-service[39m Accessibility Automation will run only on Chrome browsers.
+[90m2025-09-01T00:29:12.249Z[39m [32mDEBUG[39m [97m@wdio/browserstack-service[39m Sending launch start event
+[90m2025-09-01T00:29:12.957Z[39m [32mDEBUG[39m [97m@wdio/browserstack-service[39m [Start_Build] Success response: {"observability":{"success":true,"options":{"allow_screenshots":true},"code":null,"errors":null,"error_trace_id":null},"accessibility":null,"automate":{"success":true,"options":{"allow_screenshots":true},"code":null,"errors":null,"error_trace_id":null},"turboscale":null,"build_hashed_id":"ht3kikchdvjxvxiwjhuhlmnjw6qrdba1bko45tju","jwt":"eyJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJicm93c2Vyc3RhY2tfb2IiLCJzdWIiOiI1Mzg5Mjc3IiwiZ3JvdXBfaWQiOjUzNjczNzMsInVzZXJfaWQiOjUzODkyNzcsImJ1aWxkX2hhc2hlZF9pZCI6Imh0M2tpa2NoZHZqeHZ4aXdqaHVobG1uanc2cXJkYmExYmtvNDV0anUiLCJob29rX2FzX3Rlc3QiOiIxIiwiYnVpbGRfbmFtZSI6ImFwcF93ZWJkcml2ZXIgaW9fYW5kcm9pZCIsInByb2R1Y3RfbWFwIjoie1wib2JzZXJ2YWJpbGl0eVwiOnRydWUsXCJhdXRvbWF0ZVwiOnRydWUsXCJvcmlnaW5Gcm9tUHJvZHVjdE1hcFwiOlwiQXV0b21hdGVcIixcImJzdGFja0F1dG9tYXRpb25cIjp0cnVlLFwiY2FkXCI6dHJ1ZSxcImFjY2Vzc2liaWxpdHlBdXRvRW5hYmxlZFwiOnRydWUsXCJub25TREtcIjpmYWxzZX0iLCJncnJfcmVnaW9uIjoiIiwiaXNfbG93X3ZvbHVtZSI6ZmFsc2UsInNpZ25pbmdfa2V5X2hhc2giOiIzN2MxMTMxZTRiMmU3NDNjNzY2ZTFkNzBiZjVmMmI1N2RjNjliMTk1ZDMwMGUzMmFlOGQwMjMxMjBhNGE2ZDk3IiwiaWF0IjoxNzU2Njg2NTU0LCJleHAiOjE3NTcwMzIxNTR9.v2cTOvX5bKAPY36qPb7w1TWsRnvH6p6Pk4nWU_3uAV4","discard_build":null,"app_automate":null}
+[90m2025-09-01T00:29:12.957Z[39m [96mINFO[39m [97m@wdio/browserstack-service[39m Testhub started with id: ht3kikchdvjxvxiwjhuhlmnjw6qrdba1bko45tju
+[90m2025-09-01T00:29:22.320Z[39m [96mINFO[39m [97m@wdio/browserstack-service[39m Browserstack Local successfully started after 10611.9775ms
+[90m2025-09-01T00:29:22.582Z[39m [32mDEBUG[39m [97m@wdio/browserstack-service[39m Inside OnComplete hook..
+[90m2025-09-01T00:29:22.582Z[39m [32mDEBUG[39m [97m@wdio/browserstack-service[39m Sending stop launch event
+[90m2025-09-01T00:29:22.778Z[39m [32mDEBUG[39m [97m@wdio/browserstack-service[39m [STOP_BUILD] Success response: 
+[90m2025-09-01T00:29:22.779Z[39m [96mINFO[39m [97m@wdio/browserstack-service[39m Browserstack Local successfully started after 195.9989000000005ms
+[90m2025-09-01T00:29:22.780Z[39m [96mINFO[39m [97m@wdio/browserstack-service[39m BrowserStack service run ended for id: fd946256-cd6e-4de2-93a3-e86e69b1c822 testhub id: ht3kikchdvjxvxiwjhuhlmnjw6qrdba1bko45tju
+[90m2025-09-01T00:29:22.782Z[39m [32mDEBUG[39m [97m@wdio/browserstack-service[39m Sending SDK event with data {
+  userName: '[REDACTED]',
+  accessKey: '[REDACTED]',
+  event_type: 'SDKTestSuccessful',
+  detectedFramework: 'WebdriverIO-cucumber',
+  event_properties: {
+    sdkRunId: 'fd946256-cd6e-4de2-93a3-e86e69b1c822',
+    testhub_uuid: 'ht3kikchdvjxvxiwjhuhlmnjw6qrdba1bko45tju',
+    language_framework: 'WebdriverIO_cucumber',
+    referrer: 'WebdriverIO-cucumber/9.18.3',
+    language: 'WebdriverIO',
+    languageVersion: 'v22.17.1',
+    buildName: 'undefined',
+    buildIdentifier: 'undefined',
+    os: 'Windows_NT',
+    hostname: 'StevenMedina',
+    productMap: {
+      observability: true,
+      accessibility: null,
+      percy: false,
+      automate: true,
+      app_automate: false
+    },
+    product: [ 'observability', 'automate' ],
+    framework: 'cucumber',
+    productUsage: {
+      testObservability: {
+        enabled: true,
+        manuallySet: false,
+        buildHashedId: 'ht3kikchdvjxvxiwjhuhlmnjw6qrdba1bko45tju',
+        events: {
+          buildEvents: {
+            started: { isTriggered: true, status: 'success', error: undefined },
+            finished: { isTriggered: true, status: 'success', error: undefined }
+          },
+          testEvents: {
+            started: { triggeredCount: 0, sentCount: 0, failedCount: 0 },
+            finished: { triggeredCount: 0, sentCount: 0, failedCount: 0 }
+          },
+          hookEvents: {
+            started: { triggeredCount: 0, sentCount: 0, failedCount: 0 },
+            finished: { triggeredCount: 0, sentCount: 0, failedCount: 0 }
+          },
+          logEvents: { triggeredCount: 0, sentCount: 0, failedCount: 0 },
+          cbtSessionEvents: { triggeredCount: 0, sentCount: 0, failedCount: 0 }
+        }
+      }
+    }
+  }
+}
+[90m2025-09-01T00:29:22.919Z[39m [32mDEBUG[39m [97m@wdio/browserstack-service[39m Funnel Event Response: "{\"message\":\"SDK Event recorded successfully\"}"
+[90m2025-09-01T00:29:22.919Z[39m [32mDEBUG[39m [97m@wdio/browserstack-service[39m Funnel event success
+[90m2025-09-01T00:29:23.487Z[39m [96mINFO[39m [97m@wdio/browserstack-service[39m Upload response: {
+  "status": "success",
+  "message": "Logs upload successful in file - logs.gz"
+}
+[90m2025-09-01T00:29:23.487Z[39m [32mDEBUG[39m [97m@wdio/browserstack-service[39m Response - {
+  status: 'success',
+  message: 'Logs upload successful in file - logs.gz'
+}
+2025-09-01T00:29:27.257Z DEBUG @wdio/browserstack-service Successfully uploaded performance events Bravo
